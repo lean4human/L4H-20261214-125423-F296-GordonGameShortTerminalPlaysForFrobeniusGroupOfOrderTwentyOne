@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F296-GordonGameShortTerminalPlaysForFrobeniusGroupOfOrderTwentyOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a7bb3670dd7dc3c8b417d97f659df450c37619e2b9fce9a685ed7411122ecc57",
+      "source": {
+        "revision": "d4047e47e2b3a405c99c5ca6118be2a3328e5f1f",
+        "path": "README.md",
+        "sha256": "040e2ff6661c08148d6e922b22dcb443134bd37e1a6d02325428ea7bb0db923d",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 3, Section 2, shorter terminal plays",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the nonabelian Frobenius group of order $21$, there are legal terminal plays of lengths $11,13,15,17,19$. White wins each because its length is odd.",
+          "title": "Short terminal Gordon plays in the Frobenius group of order twenty-one",
+          "value": "These examples give exact lengths below the full terrace length."
+        },
+        "zh": {
+          "statement": "在 $21$ 阶非交换 Frobenius 群上，存在长度为 $11,13,15,17,19$ 的合法终局。每局长度均为奇数，故白方获胜。",
+          "title": "二十一阶 Frobenius 群上较短的 Gordon 终局",
+          "value": "这些例子逐项给出短于完整序列的终局长度。"
+        }
+      }
+    }
+  }
 }
