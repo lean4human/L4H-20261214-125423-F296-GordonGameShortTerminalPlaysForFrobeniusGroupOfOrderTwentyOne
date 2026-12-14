@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "最短十一与最长十九均为奇数且小于满长二十。",
+      "clause": "source-claim",
+      "conclusion": "每个剩余步长要么用过，要么指向旧位置，故确实终止。",
+      "definitions": "以七为基分解编号，三阶分量通过二的幂作用于七阶分量。",
+      "dependencies": "终止性检验穷尽全部步长，奇偶性使用最后一步获胜规则。",
+      "hypotheses": "起点零，步长互异非零且累计到达位置不能重复。",
+      "nonvacuity": "七的模乘二作用有三阶，具体操作给出二十一元素群。",
+      "quantifiers": "五个指定奇数各要求至少一条终局走法。",
+      "scope_and_credit": "第三页列出短局存在性，无需断言先手能够强制这些局面。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "56293f4ff5ac1e3b89b5a200df215a679eb078b30110e022bb1b034d8c548ddd",
+  "repository": "lean4human/L4H-20261214-125423-F296-GordonGameShortTerminalPlaysForFrobeniusGroupOfOrderTwentyOne",
+  "reviewer_operation": "site-review-mfdBstdjypxmyciBijylhtkp0ho8TKr6c9H0wOPQU7c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "五个指定奇数各要求至少一条终局走法。以七为基分解编号，三阶分量通过二的幂作用于七阶分量。起点零，步长互异非零且累计到达位置不能重复。每个剩余步长要么用过，要么指向旧位置，故确实终止。最短十一与最长十九均为奇数且小于满长二十。七的模乘二作用有三阶，具体操作给出二十一元素群。终止性检验穷尽全部步长，奇偶性使用最后一步获胜规则。第三页列出短局存在性，无需断言先手能够强制这些局面。",
+  "source_digest": "040e2ff6661c08148d6e922b22dcb443134bd37e1a6d02325428ea7bb0db923d",
+  "target_id": "proposition"
+}
