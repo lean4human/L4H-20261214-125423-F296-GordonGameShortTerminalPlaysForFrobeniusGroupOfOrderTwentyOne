@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a7bb3670dd7dc3c8b417d97f659df450c37619e2b9fce9a685ed7411122ecc57",
-      "source": {
-        "revision": "d4047e47e2b3a405c99c5ca6118be2a3328e5f1f",
-        "path": "README.md",
-        "sha256": "040e2ff6661c08148d6e922b22dcb443134bd37e1a6d02325428ea7bb0db923d",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 3, Section 2, shorter terminal plays",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "In the nonabelian Frobenius group of order $21$, there are legal terminal plays of lengths $11,13,15,17,19$. White wins each because its length is odd.",
@@ -35,7 +23,43 @@
           "title": "二十一阶 Frobenius 群上较短的 Gordon 终局",
           "value": "这些例子逐项给出短于完整序列的终局长度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "In the nonabelian Frobenius group of order $21$, there are legal terminal plays of lengths $11,13,15,17,19$. White wins each because its length is odd.",
+          "correspondence": "These examples give exact lengths below the full terrace length.",
+          "definitions": "The file gives the legal steps and finite minimax definition, with the stated group and parameters.",
+          "hypotheses": "Use the finite group with the stated order or multiplication. In the Gordon game White starts at the identity. Both the new position and the step must be unused. A player who cannot move loses.",
+          "reviewer": "site-review-mfdBstdjypxmyciBijylhtkp0ho8TKr6c9H0wOPQU7c",
+          "scope": "Page 3, Section 2, shorter terminal plays",
+          "source_statement": "inextensible"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "5b9c29856d98ae8b1f95477142ca2f78d8fd4db293444efa44d2600f03c86853",
+          "owner_pull_request": 1,
+          "proposal_sha256": "56293f4ff5ac1e3b89b5a200df215a679eb078b30110e022bb1b034d8c548ddd"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-d4047e47e2b3a405c99c5ca6118be2a3328e5f1f",
+        "reviewer": "site-review-mfdBstdjypxmyciBijylhtkp0ho8TKr6c9H0wOPQU7c",
+        "source_sha256": "040e2ff6661c08148d6e922b22dcb443134bd37e1a6d02325428ea7bb0db923d",
+        "target_digest": "a7bb3670dd7dc3c8b417d97f659df450c37619e2b9fce9a685ed7411122ecc57"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 3, Section 2, shorter terminal plays",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "d4047e47e2b3a405c99c5ca6118be2a3328e5f1f",
+        "sha256": "040e2ff6661c08148d6e922b22dcb443134bd37e1a6d02325428ea7bb0db923d"
+      },
+      "state": "ready",
+      "target_digest": "a7bb3670dd7dc3c8b417d97f659df450c37619e2b9fce9a685ed7411122ecc57"
     }
   }
 }
